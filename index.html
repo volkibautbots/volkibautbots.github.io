@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Konfiguratoren & Tools – volkibautbots</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --text: #1f2328;
+      --muted: #59636e;
+      --border: #d0d7de;
+      --accent: #0969da;
+      --accent-hover: #0550ae;
+      --tag-bg: #eef2f6;
+      --tag-live-bg: #dafbe1;
+      --tag-live-text: #116329;
+      --tag-proto-bg: #ddf4ff;
+      --tag-proto-text: #0969da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --surface: #161b22;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --border: #30363d;
+        --accent: #58a6ff;
+        --accent-hover: #79c0ff;
+        --tag-bg: #21262d;
+        --tag-live-bg: #122d1b;
+        --tag-live-text: #56d364;
+        --tag-proto-bg: #13233a;
+        --tag-proto-text: #79c0ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    .badge-live {
+      background: var(--tag-live-bg);
+      color: var(--tag-live-text);
+    }
+    .badge-proto {
+      background: var(--tag-proto-bg);
+      color: var(--tag-proto-text);
+    }
+    .date {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .card h2 {
+      margin: 8px 0 6px;
+      font-size: 1.15rem;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-top: 6px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--tag-bg);
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+    .btn:hover {
+      opacity: 0.92;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Konfiguratoren &amp; Web-Tools</h1>
+      <p class="subtitle">Zentrale Startseite aller öffentlichen GitHub-Pages-Werkzeuge von volkibautbots (schematische Auslegung, ohne Preise).</p>
+    </header>
+
+    <main class="grid">
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <span class="badge badge-live">Live</span>
+            <span class="date">Stand: 21.11.2026</span>
+          </div>
+          <h2>Doppelmembrangasspeicher-Konfigurator</h2>
+          <p>Schematische Auslegung von Doppelmembrangasspeichern inkl. Volumentabelle und Stückliste.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://volkibautbots.github.io/gasspeicher-konfigurator/" target="_blank" rel="noopener">Öffnen</a>
+          <a class="btn" href="https://github.com/volkibautbots/gasspeicher-konfigurator" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <span class="badge badge-live">Live</span>
+            <span class="date">Stand: 22.11.2026</span>
+          </div>
+          <h2>Fermenter-Konfigurator</h2>
+          <p>Schematischer Konfigurator für Biogas-Fermenter mit Auslegungsregeln und Druckansicht.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://volkibautbots.github.io/fermenter-konfigurator/" target="_blank" rel="noopener">Öffnen</a>
+          <a class="btn" href="https://github.com/volkibautbots/fermenter-konfigurator" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <span class="badge badge-live">Live</span>
+            <span class="date">Stand: 04.12.2026</span>
+          </div>
+          <h2>Rührwerks-Konfigurator</h2>
+          <p>Schematische Auslegung von Rührwerken in Rundbehältern nach Leistungsklassen.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://volkibautbots.github.io/ruehrwerk-konfigurator/" target="_blank" rel="noopener">Öffnen</a>
+          <a class="btn" href="https://github.com/volkibautbots/ruehrwerk-konfigurator" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <span class="badge badge-live">Live</span>
+            <span class="date">Stand: 06.11.2026</span>
+          </div>
+          <h2>Behälterverkleidungs-Rechner</h2>
+          <p>Flächen- und Materialrechner für Zylinder, Dämmung, Aluminiumverkleidung und Foliendach.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://volkibautbots.github.io/behaelter-rechner/" target="_blank" rel="noopener">Öffnen</a>
+          <a class="btn" href="https://github.com/volkibautbots/behaelter-rechner" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <span class="badge badge-proto">Prototyp</span>
+            <span class="date">Stand: 07.12.2026</span>
+          </div>
+          <h2>Messe-Gesprächserfassung</h2>
+          <p>Browser-Tool zur Gesprächserfassung mit lokaler Texterkennung – alle Daten bleiben lokal im Browser.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://volkibautbots.github.io/messe-gespraechserfassung/" target="_blank" rel="noopener">Öffnen</a>
+          <a class="btn" href="https://github.com/volkibautbots/messe-gespraechserfassung" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <span>volkibautbots · Stand: 11.12.2026</span>
+      <a href="https://github.com/volkibautbots" target="_blank" rel="noopener">Alle Repositories auf GitHub</a>
+    </footer>
+  </div>
+</body>
+</html>
